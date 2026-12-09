@@ -2,6 +2,8 @@
 
 A handwritten digit recognizer built from scratch with NumPy and a live drawing web app.
 
+live demo - https://number-guesser-website.vercel.app/
+
 ![Demo](assets/webapp_screenshot.png)
 
 ## How to Use
@@ -35,3 +37,5 @@ Open `http://localhost:8000` in your browser:
    pip install numpy pandas matplotlib jupyter
    ```
    Running the notebook trains the network and updates `website/weights.json`.
+
+NOTE : The frontend is heavily inspired from Sebastian Lague's video on neural networks. check it out - https://youtu.be/hfMk-kjRv4c 
