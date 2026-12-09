@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digit Guesser</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="workspace">
+    <!-- Left Side: Canvas + Control Hint -->
+    <section class="left-panel">
+      <canvas id="draw-canvas" width="28" height="28"></canvas>
+      <p class="controls-hint">
+        Left mouse: Draw &nbsp;|&nbsp; Right mouse: Erase &nbsp;|&nbsp;
+        <span id="clear-trigger" title="Click or press C">C: Clear</span>
+      </p>
+    </section>
+
+    <!-- Right Side: Sorted Word + Percentage List -->
+    <section class="right-panel">
+      <div id="confidence-list" class="confidence-list"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
